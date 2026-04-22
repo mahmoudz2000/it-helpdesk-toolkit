@@ -1,0 +1,7 @@
+SYSTEM HEALTH REPORT
+==============================
+OS      : Windows 11
+Host    : Mahmoud
+Time    : 22-04-2026 13:05:03
+RAM Usage : 59.9%
+Disk Usage: 19.1%
